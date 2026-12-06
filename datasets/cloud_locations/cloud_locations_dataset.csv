@@ -458,6 +458,9 @@ southeastasia-az1,AZURE,3,SG,ZONE,2,0.0,azure-southeastasia,azure-southeastasia-
 southeastasia-az2,AZURE,3,SG,ZONE,2,0.0,azure-southeastasia,azure-southeastasia-az2
 southeastasia-az3,AZURE,3,SG,ZONE,2,0.0,azure-southeastasia,azure-southeastasia-az3
 southeastasia3,AZURE,3,MY,REGION,1,0.0,,azure-southeastasia3
+southeastasia3-az1,AZURE,3,MY,ZONE,2,0.0,azure-southeastasia3,azure-southeastasia3-az1
+southeastasia3-az2,AZURE,3,MY,ZONE,2,0.0,azure-southeastasia3,azure-southeastasia3-az2
+southeastasia3-az3,AZURE,3,MY,ZONE,2,0.0,azure-southeastasia3,azure-southeastasia3-az3
 southindia,AZURE,3,IN,REGION,1,0.0,,azure-southindia
 spaincentral,AZURE,3,ES,REGION,1,0.0,,azure-spaincentral
 spaincentral-az1,AZURE,3,ES,ZONE,2,0.0,azure-spaincentral,azure-spaincentral-az1
@@ -473,6 +476,9 @@ switzerlandnorth-az2,AZURE,3,CH,ZONE,2,0.0,azure-switzerlandnorth,azure-switzerl
 switzerlandnorth-az3,AZURE,3,CH,ZONE,2,0.0,azure-switzerlandnorth,azure-switzerlandnorth-az3
 switzerlandwest,AZURE,3,CH,REGION,1,0.0,,azure-switzerlandwest
 taiwannorth,AZURE,3,TW,REGION,1,0.0,,azure-taiwannorth
+taiwannorth-az1,AZURE,3,TW,ZONE,2,0.0,azure-taiwannorth,azure-taiwannorth-az1
+taiwannorth-az2,AZURE,3,TW,ZONE,2,0.0,azure-taiwannorth,azure-taiwannorth-az2
+taiwannorth-az3,AZURE,3,TW,ZONE,2,0.0,azure-taiwannorth,azure-taiwannorth-az3
 uaecentral,AZURE,3,AE,REGION,1,0.0,,azure-uaecentral
 uaenorth,AZURE,3,AE,REGION,1,0.0,,azure-uaenorth
 uaenorth-az1,AZURE,3,AE,ZONE,2,0.0,azure-uaenorth,azure-uaenorth-az1
