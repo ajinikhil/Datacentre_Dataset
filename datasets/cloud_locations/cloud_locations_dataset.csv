@@ -504,6 +504,7 @@ westus3,AZURE,3,US,REGION,1,0.0,,azure-westus3
 westus3-az1,AZURE,3,US,ZONE,2,0.0,azure-westus3,azure-westus3-az1
 westus3-az2,AZURE,3,US,ZONE,2,0.0,azure-westus3,azure-westus3-az2
 westus3-az3,AZURE,3,US,ZONE,2,0.0,azure-westus3,azure-westus3-az3
+global,GCP,1,,UNKNOWN(6),6,0.0,,gcp-global
 af-casablanca-1,OCI,4,MA,REGION,1,0.0,,oci-af-casablanca-1
 af-casablanca-1-ad-1,OCI,4,MA,ZONE,2,0.0,oci-af-casablanca-1,oci-af-casablanca-1-ad-1
 af-johannesburg-1,OCI,4,ZA,REGION,1,0.0,,oci-af-johannesburg-1
